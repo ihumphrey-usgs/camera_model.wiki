@@ -1,5 +1,7 @@
 # x,y to sample,line
 
+_Ground to image will need to do this near the end of its implementation._
+
 The following equation is from [NAIF MDIS Distortion Model](http://naif.jpl.nasa.gov/pub/naif/pds/data/mess-e_v_h-spice-6-v1.0/messsp_1000/data/ik/msgr_mdis_v160.ti)
 
 ![x,y to sample,line](http://mathurl.com/z9r3yqj.png)
@@ -15,6 +17,8 @@ where
 * _l<sub>0</sub>_ = principal point (line)
 
 # sample,line to x,y
+
+_Image to ground will need to do this near the beginning of its implementation._
 
 This is an affine transformation from the sample,line coordinates of the image (also called pixel coordinates) to the x,y coordinates on the image plane (also called focal plane).
 
