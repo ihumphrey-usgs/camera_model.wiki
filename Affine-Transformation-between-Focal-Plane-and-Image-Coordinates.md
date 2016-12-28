@@ -1,5 +1,7 @@
 # x,y to sample,line
 
+The following equation is from [NAIF MDIS Distortion Model](http://naif.jpl.nasa.gov/pub/naif/pds/data/mess-e_v_h-spice-6-v1.0/messsp_1000/data/ik/msgr_mdis_v160.ti)
+
 ![x,y to sample,line](http://mathurl.com/z9r3yqj.png)
 
 # sample,line to x,y
