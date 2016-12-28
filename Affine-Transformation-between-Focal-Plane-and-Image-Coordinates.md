@@ -5,14 +5,14 @@ The following equation is from [NAIF MDIS Distortion Model](http://naif.jpl.nasa
 ![x,y to sample,line](http://mathurl.com/z9r3yqj.png)
 
 where
-_s_ = image sample
-_l_ = image line
-_Is_ = ITRANSS = x component of focal plane to image coordinates transformation matrix
-_Il_ = ITRANSL = y component of focal plane to image coordinates transformation matrix
-_x_ = focal plane measurement from optical center (mm)
-_y_ = focal plane measurement from optical center (mm)
-_s<sub>0</sub> = principal point (sample)
-_l<sub>0</sub> = principal point (line)
+* _s_ = image sample
+* _l_ = image line
+* _Is_ = ITRANSS = focal plane to image coordinates transformation matrix
+* _Il_ = ITRANSL = focal plane to image coordinates transformation matrix
+* _x_ = focal plane measurement from optical center (mm)
+* _y_ = focal plane measurement from optical center (mm)
+* _s<sub>0</sub> = principal point (sample)
+* _l<sub>0</sub> = principal point (line)
 
 # sample,line to x,y
 
@@ -23,3 +23,13 @@ Note that sample,line do not have units, while x,y are measured in mm from the f
 Derived from the transformation NAIF has provided (see x,y to sample,line), we have the following equation:
 
 ![sample,line to x,y](http://mathurl.com/hlng7yz.png)
+
+where
+* _x_ = focal plane measurement from center in x direction (mm)
+* _y_ = focal plane measurement from center in y direction (mm)
+* _Tx_ = TRANSX = image coordinates to focal plane transformation matrix
+* _Ty_ = TRANSY = image coordinates to focal plane transformation matrix
+* _s_ = image sample
+* _l_ = image line
+* _s<sub>0</sub>_ = principal point (sample)
+* _l<sub>0</sub>_ = principal point (line)
