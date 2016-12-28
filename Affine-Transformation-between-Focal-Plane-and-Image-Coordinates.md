@@ -11,8 +11,8 @@ where
 * _Il_ = ITRANSL = focal plane to image coordinates transformation matrix
 * _x_ = focal plane measurement from optical center (mm)
 * _y_ = focal plane measurement from optical center (mm)
-* _s<sub>0</sub> = principal point (sample)
-* _l<sub>0</sub> = principal point (line)
+* _s<sub>0</sub>_ = principal point (sample)
+* _l<sub>0</sub>_ = principal point (line)
 
 # sample,line to x,y
 
