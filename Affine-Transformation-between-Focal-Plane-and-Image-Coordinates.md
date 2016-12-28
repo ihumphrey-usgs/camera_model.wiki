@@ -1,0 +1,13 @@
+# x,y to sample,line
+
+![x,y to sample,line](http://mathurl.com/z9r3yqj.png)
+
+# sample,line to x,y
+
+This is an affine transformation from the sample,line coordinates of the image (also called pixel coordinates) to the x,y coordinates on the image plane (also called focal plane).
+
+Note that sample,line do not have units, while x,y are measured in mm from the focal plane (optical center of lens/mirror).
+
+Derived from the transformation NAIF has provided (see x,y to sample,line), we have the following equation:
+
+![sample,line to x,y](http://mathurl.com/hlng7yz.png)
