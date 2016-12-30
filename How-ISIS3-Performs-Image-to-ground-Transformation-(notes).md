@@ -170,6 +170,19 @@ bool CameraGroundMap::SetFocalPlane(const double ux, const double uy, const doub
    This routine will then attempt to intersect the look direction with the target.
    Returns true if look direction intersects the target. */
 bool Sensor::SetLookDirection(const double v[3]) {
+  vector<double> lookC(v, v+3);
+
+  // Convert look vector to body-fixed
+  const vector<double> &lookJ = instrumentRotation()->J2000Vector(lookC);
+  const vector<double> &lookB = bodyFixedRotation()->ReferenceVector(lookJ);
+
+  // Copy body-fixed vector to member, m_lookB
+  //...
+  // See if body-fixed vector intersects the target planet
+  const vector<double> &sB = bodyRotation()->ReferenceVector(
+      instrumentPosition()->Coordinate());
+
+  return target()->shape()->intersectSurface(sB, lookB);
 }
 ```
 
