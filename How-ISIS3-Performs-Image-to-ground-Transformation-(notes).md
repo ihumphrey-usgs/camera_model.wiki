@@ -141,11 +141,13 @@ Convert between undistorted focal plane coordinates (x/y) in mm and ground coord
 bool CameraGroundMap::SetFocalPlane(const double ux, const double uy, const double uz) {
   NaifStatus::CheckErrors();
 
+  // Put undistorted (ideal) focal plane (image plane) coordinates into a vector
   SpiceDouble lookC[3];
   lookC[0] = ux;
   lookC[1] = uy;
   lookC[2] = uz;
 
+  // Create a unit (look) vector from above vector.
   SpiceDoulbe unitLookC[3];
   vhat_c(lookC, unitLookC);
 
