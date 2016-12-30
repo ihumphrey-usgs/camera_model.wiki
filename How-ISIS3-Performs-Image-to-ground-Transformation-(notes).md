@@ -178,10 +178,13 @@ bool Sensor::SetLookDirection(const double v[3]) {
 
   // Copy body-fixed vector to member, m_lookB
   //...
-  // See if body-fixed vector intersects the target planet
+  
+  // sB = spacecraft position in body-fixed coordinate system
   const vector<double> &sB = bodyRotation()->ReferenceVector(
       instrumentPosition()->Coordinate());
-
+  
+  // See if body-fixed vector intersects the target planet
+  // ShapeModel::intersectSurface() uses surfpt_c routine.
   return target()->shape()->intersectSurface(sB, lookB);
 }
 ```
